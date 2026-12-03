@@ -1,0 +1,13 @@
+# Large datasets
+data/*.csv
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
